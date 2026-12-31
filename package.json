@@ -24,7 +24,7 @@
     "upgrade": "pnpm update --latest"
   },
   "devDependencies": {
-    "markdownlint-cli": "^0.49.1",
+    "markdownlint-cli": "^0.50.1",
     "prettier": "^3.9.10"
   },
   "keywords": [
