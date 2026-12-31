@@ -18,7 +18,7 @@ Analyze the current git changes and create a well-crafted commit message, then c
    - Add a blank line followed by detailed explanation if the changes are complex
    - Focus on the "why" and "what", not the "how"
    - Check if the project uses conventional commit prefixes (feat:, fix:, docs:, refactor:, chore:, etc.) by examining recent git log, and follow that convention
-6. Run `git add -A` to stage all changes
+6. Stage only the files that belong in this commit, by name: `git add <file> ...`. Do not use `git add -A` or `git add .`. If you are not sure a file belongs, leave it out and tell the user
 7. Execute `git commit` with the generated message using proper heredoc formatting
 8. Show the user the final commit message and confirm the commit was successful
 
